@@ -1,5 +1,3 @@
-# Troubleshooting
-
 If the bot is missing any required permission, it might not work properly.
 
 | Symptoms | Probable Cause | Fix |
