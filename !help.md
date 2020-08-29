@@ -1,4 +1,4 @@
-Lists all available commands or info about a specific command.
+Lists all available commands. If a command's name is specified, prints more info about that specific command.
 
 ## Usage
 
