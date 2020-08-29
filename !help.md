@@ -6,8 +6,6 @@ Lists all available commands. If a command's name is specified, prints more info
 !help [command name] [--no-dm]
 ```
 
-## Arguments
-
 | Argument | Description |
 | :-- | :-- |
 | `[command name]` | Name of the command to display the help. |
