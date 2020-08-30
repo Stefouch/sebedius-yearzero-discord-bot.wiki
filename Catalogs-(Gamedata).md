@@ -9,8 +9,8 @@ You can help expand Sebedius's Catalogs. Create a Google or Excel sheet followin
 # Filename Syntax
 
 ```
-Monsters catalog: ./gamedata/<game>/<game>-monsters-catalog.csv
-Weapons catalog:  ./gamedata/<game>/<game>-weapons-catalog.csv
+Monsters catalog:  ./gamedata/<game>/<game>-monsters-catalog.csv
+Weapons catalog:   ./gamedata/<game>/<game>-weapons-catalog.csv
 ```
 Replace `<game>` with one of the supported [[game's abbreviations|Games]].
 
