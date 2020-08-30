@@ -6,3 +6,7 @@ Draws a random threat against the Ark.
 !arkthreat
 !akth
 ```
+
+## See Also
+
+* [[!threat]]
