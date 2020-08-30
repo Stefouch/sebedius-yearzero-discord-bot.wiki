@@ -1,4 +1,4 @@
-Rolls dice for a GenLab Alpha Animal Power and checks for any Feral Effect.
+Rolls dice for a GenLab Alpha **Animal Power** and checks for any **Feral Effect**.
 
 ## Usage
 
