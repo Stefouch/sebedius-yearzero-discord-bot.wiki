@@ -10,7 +10,7 @@ Rolls a random attack from a monster.
 
 | Argument | Description |
 | :-- | :-- |
-| `[game]` | Specifies the game you are using. Can be omitted. |
+| `[game]` | Specifies the [[game\|Games]] you are using. Can be omitted. |
 | `<monster>` | Specifies the name of the monster you want to fetch. |
 | `[number]` | Specifies the desired attack instead of choosing a random one. |
 | `-private\|-p` | Sends the message in a private DM. |
