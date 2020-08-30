@@ -14,7 +14,7 @@ Available sources are (combine one or more):
 * `ely` – Mutant: Elysium
 * `astra` – Mutant: Ad Astra
 
-Metaplot items are removed by default. Use `meta` to add them to the stack.<br>
+Metaplot items are removed by default. Use `meta` to add them to the stack.
 Use `all` to pick from all book sources (including metaplot items).
 
 ## Examples
