@@ -3,21 +3,21 @@ Draws a random mutation from the MYZ rulebooks.
 ## Usage
 
 ```
-!drawmutation [sources...]
-!drawmut [sources...]
+!drawmutation [all | gla zc2 zc5 psi]
+!drawmut      [all | gla zc2 zc5 psi]
 ```
 
-Available sources are (combine one or more):
-* `gla` – Mutant: Year Zero (default if none are specified)
-* `zc2` – Mutant: GenLab Alpha
-* `mek` – Mutant: Mechatron
-* `ely` – Mutant: Elysium
-* `astra` – Mutant: Ad Astra
-
-Metaplot items are removed by default. Use `meta` to add them to the stack.
-Use `all` to pick from all book sources (including metaplot items).
+| Argument | Description |
+| :-- | :-- |
+| `gla` | Adds *Mutant: GenLab Alpha* mutations |
+| `zc2` | Adds *Zone Compendium 2: Dead Blue Sea* mutations |
+| `zc5` | Adds *Zone Compendium 5: Hotel Imperator* mutations |
+| `psi` | Draws only from **Psionic/mental** mutations |
+| `all` | Picks from **all** book sources |
 
 ## Examples
 
-* `!artifact myz meta gla`<br>
-* `!artifact mek`
+* `!drawmutation` → Only *Mutant: Year Zero* mutations.
+* `!drawmut gla zc2`
+* `!drawmut psi`
+* `!drawmut all`
