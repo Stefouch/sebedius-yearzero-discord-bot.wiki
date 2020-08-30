@@ -37,7 +37,9 @@ A monster's attack can be defined by several different syntaxes:
 | Syntax | Example | Description |
 | :-- | :-- | :-- |
 | `plain text` | Hello World! | Plain text. |
+| `atk-<filename>` | atk-xeno-bloodburster | Redirects towards a [[signature attack file|Signature Attack (Gamedata)]]. |
 | `{unarmed}` | {unarmed} | Unarmed attack. |
+| `{<name>}` | {kick} | Creates. |
 
 ## Examples
 
