@@ -19,5 +19,5 @@ Use `all` to pick from all book sources (including metaplot items).
 
 ## Examples
 
-`!artifact myz meta gla`<br>
-`!artifact mek`
+* `!artifact myz meta gla`<br>
+* `!artifact mek`
