@@ -23,7 +23,49 @@ Rolls dice for any Year Zero roleplaying game.
 
 ## Dice Syntax
 
-A maximum of **42** dice can be rolled at once: If you try to roll more, it won't happen.
+### D6, D66 or D666 Roll
+
+```
+!roll d6
+!roll d66
+!roll d666
+```
+
+### Generic Roll
+
+```
+!roll <[X]d[Y][±Z]...>
+```
+
+Rolls `X` dice of range `Y`, modified by `+Z` or `-Z`.
+
+*Example:* `!roll d20+3d4-2`
+
+### Year Zero Roll
+
+```
+!roll <number><b|s|n|g|d|a>
+!roll <a|d><6|8|10|12>
+```
+
+Use a number in any combinations with these letters:
+
+| Letter | Type | Example |
+| :-- | :-- | :-- |
+| `b` | Base dice (attributes) | !roll 5b |
+| `s` | Skill dice (or Stress dice for *Alien RPG*) | !roll 3s |
+| `n` | Negative dice (*MYZ* and *FBL* only) | !roll 2n |
+| `d` | Generic dice (or Ammo dice for *Twilight 2000*) | !roll 6d |
+| `a` | Ammo dice (*Twilight 2000* only) | !roll 4a |
+| `a8` or `d8`| D8 Artifact die (see *FBL*) | !roll a8 |
+| `a10` or `d10`| D10 Artifact die (see *FBL*) | !roll a10 |
+| `a12` or `d12`| D12 Artifact die (see *FBL*) | !roll d12 |
+
+*Example:* `!roll 5b 3s 2g`
+
+### Notes
+
+* A maximum of **42** dice can be rolled at once: If you try to roll more, it won't happen.
 
 ## Reaction Menu
 
@@ -34,6 +76,17 @@ A maximum of **42** dice can be rolled at once: If you try to roll more, it won'
 
 The reaction menu is available for 2 minutes.<br>
 Only the user who initially rolled the dice can push them.
+
+## Shortcut Commands
+
+Instead of typing `!roll [game] <dice>` you can use one of the following shortcut commands to omit the `[game]` argument. For example, `!rollf 4b 3s` is the same as `!r 4b3s`.
+
+| Game | Command | Alias |
+| :-- | :-- | :-- |
+| *Mutant: Year Zero* | `!rollmyz` | `!rollm` or `!rm` |
+| *Forbidden Lands* | `!rollfbl` | `!rollf` or `!rf` |
+| *Alien RPG* | `!rollalien` | `!rolla` or `!ra` |
+| *Coriolis* | `!rollcoriolis` | `!rollc` or `!rc` |
 
 ## Examples
 
@@ -46,5 +99,6 @@ Only the user who initially rolled the dice can push them.
 * `!rv 6d -p 2` → Rolls 6 dice for *Vaesen* and the roll can be pushed twice.
 * `!ra 8b 2s` → Rolls 8 base and 2 stress dice for the *Alien RPG*. Pushing them will add an extra stress die.
 * `!roll d66` → Rolls a D66 (D6 × 10 + D6).
-* `!roll 2d` → Rolls two hexahedrons.
+* `!roll 2d6` → Rolls two hexahedrons.
+* `!roll 2d` → Rolls two skill dice or, if *Twilight 2000*, two Ammo dice.
 * `!roll d2` → Rolls a d2 (a coin).
