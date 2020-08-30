@@ -4,8 +4,5 @@ Draws a random threat against the Ark.
 
 ```
 !arkthreat
+!akth
 ```
-
-## Aliases
-
-`akth`
