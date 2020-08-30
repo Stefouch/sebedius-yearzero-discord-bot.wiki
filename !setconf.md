@@ -20,6 +20,7 @@ If you omit the new value, it returns the current value.
 * `!setconf prefix prefix` → Sets the bot's prefix to `prefix`. *D'Oh!*
 * `!setconf game` → Gets the current value for the "game" parameter.
 * `!setconf game t2k` → Sets the game to *Twilight 2000*.
+* `!setconf game dtc` → Returns an error.
 
 ## See Also
 
