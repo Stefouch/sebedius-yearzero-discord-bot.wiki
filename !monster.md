@@ -11,7 +11,7 @@ If no argument is provided, instead generates a random monster according to the 
 
 | Argument | Description |
 | :-- | :-- |
-| `[game]` | Specifies the game you are using. Can be omitted. |
+| `[game]` | Specifies the [[game\|Games]] you are using. Can be omitted. |
 | `<monster>` | Specifies the name of the monster you want to fetch. |
 | `[-attack\|-atk\|-a] [number]` | Specifies that you also want to roll an attack. If a number is added, the bot will use that value instead of rolling a random attack.<br>You can also type `<monster> [number]` instead of the `<monster> -a [number]`). |
 | `-private\|-p` | Sends the message in a private DM. |
