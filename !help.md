@@ -13,5 +13,5 @@ Lists all available commands. If a command's name is specified, prints more info
 
 ## Examples
 
-`!help --no-dm`<br>
-`!help roll`
+* `!help --no-dm`
+* `!help roll`
