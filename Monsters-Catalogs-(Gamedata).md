@@ -25,7 +25,7 @@ The table should contain several columns, each defines a "property" of the monst
 | speed | Number | Speed of the monster: how many initiative cards it draws in combat. |
 | hp | Number | Health value of the monster. Usually equal to the Strength attribute. |
 | armor | Number(s) | Armor Rating of the monster.<br>Specific types of resistances are defined with the syntax `type:value`, like `fire:2`.<br>Multiple values are separated with a `\|` horizontal bar character.<br>For damage immunities, use a value of `1000`. |
-| skills | String(s) & Number(s) | Skills of the monster. Syntax: `<skill_1> <value_1>\|<skill_2> <value_2>\|...` like `Fight 2|Shoot 3`.<br>Multiple values are separated with a `\|` horizontal bar character. |
+| skills | String(s) & Number(s) | Skills of the monster. Syntax: `<skill_1> <value_1>\|<skill_2> <value_2>\|...` like `Fight 2\|Shoot 3`.<br>Multiple values are separated with a `\|` horizontal bar character. |
 | special | Text | Any additional special features. Plain text. |
 | source | String | Source of the monster (which defines its dice mechanics). See [[game's abbreviations\|game]]. |
 | attacks | Object(s) | Weapons or signature attacks of the monster. See below.<br>Multiple attacks are separated with a `\|` horizontal bar character. |
@@ -37,9 +37,13 @@ A monster's attack can be defined by several different syntaxes:
 | Syntax | Example | Description |
 | :-- | :-- | :-- |
 | `plain text` | Hello World! | Plain text. |
-| `atk-<filename>` | atk-xeno-bloodburster | Redirects towards a [[signature attack file|Signature Attack (Gamedata)]]. |
-| `{unarmed}` | {unarmed} | Unarmed attack. |
-| `{<name>}` | {kick} | Creates. |
+| `atk-<filename>` | atk-xeno-bloodburster | Redirects towards a [[signature attack file\|Signature Attack (Gamedata)]]. |
+| `{unarmed}` | {unarmed} | Unarmed attack. Shortcut for `{unarmed:0:1:0}` |
+| `{<name>}` | {kungfu} | Shortcut for `{<name>:0:1:r0}`. |
+| `{<weaponID>}` | {wmyz-scrapknife} | Redirects to a [weapon](#Weapons-Catalog-Syntax) from the catalogs. |
+| `{<name>:<effect>}` | {repairs:Can perform repairs.} | Creates a special attack with only a name and an effect. |
+| `{<name>:<bonus>:<damage>:[c\|r]<range>}` | {acid spit:0:1:2} | Creates an attack with name, bonus, damage and range.  |
+| `{<name>:<bonus>:<damage>:[c\|r]<range>:<special>}` | {attack:0:1:0:Inflicts doubt instead of damage.} | Same as above, but with an additional special effect.<br>**Auto Replace:**<br>• `~` → Monster's name<br>• `~success` → Success symbol<br>• `\n` – Carriage return |
 
 ## Examples
 
