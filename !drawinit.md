@@ -16,6 +16,6 @@ If one attempts to draw an initiative card from an empty deck, a new deck of ini
 
 ## Examples
 
-* `!drawinit` or `!drawinit 1` → Draws one initiative cards.<br>
-* `!drawinit -shuffle` → Shuffles all the initiative cards in a new deck (= reset), then draws one initiative card.<br>
+* `!drawinit` or `!drawinit 1` → Draws one initiative cards.
+* `!drawinit -shuffle` → Shuffles all the initiative cards in a new deck (= reset), then draws one initiative card.
 * `!drawinit 2 -haste 3` → Draws 3 initiative cards and keeps the best one, then repeats the process one more time to have a total of 2 cards.
