@@ -24,4 +24,4 @@ If no argument is provided, instead generates a random monster according to the 
 
 `!monster myz cannibal -p`<br>
 `!mon myz automaton -a`<br>
-`!mon alien xeno -a 6 -p`
+`!mon alien xeno 6 -p`
