@@ -10,14 +10,13 @@ Rolls dice for an Elysium **Contact** and checks for any **Backlash**.
 | Argument | Description |
 | :-- | :-- |
 | `<ip>` | Quantity of Influence Points (IP) spent. |
+## Examples
+
+* `!contact 2`
+* `!ip 1`
 
 ## See Also
 
 * [[!mutation]]
 * [[!feral]]
 * [[!module]]
-
-## Examples
-
-* `!contact 2`
-* `!ip 1`
