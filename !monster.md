@@ -22,7 +22,7 @@ If no argument is provided, instead generates a random monster according to the 
 
 ## Examples
 
-`!monster myz cannibal -p`<br>
-`!mon myz automaton -a`<br>
-`!mon alien xeno 6 -p`<br>
-`!mon`
+* `!monster myz cannibal -p`
+* `!mon myz automaton -a`
+* `!mon alien xeno 6 -p`
+* `!mon`
