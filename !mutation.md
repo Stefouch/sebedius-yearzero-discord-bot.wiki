@@ -1,4 +1,4 @@
-Rolls dice for a Mutation and checks for any Misfire.
+Rolls dice for a **Mutation** and checks for any **Misfire**.
 
 ## Usage
 
