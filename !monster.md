@@ -5,8 +5,8 @@ If no argument is provided, instead generates a random monster according to the 
 ## Usage
 
 ```
-!monster [game] <monster> [[-attack|-atk|-a] [number]] [-private|-p]
-!mon     [game] <monster> [[-attack|-atk|-a] [number]] [-private|-p]
+!monster [[game] <monster> [[-attack|-atk|-a] [number]] [-private|-p]]
+!mon     [[game] <monster> [[-attack|-atk|-a] [number]] [-private|-p]]
 ```
 
 | Argument | Description |
