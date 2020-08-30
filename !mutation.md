@@ -12,14 +12,14 @@ Rolls dice for a **Mutation** and checks for any **Misfire**.
 | :-- | :-- |
 | `<mp>` | Quantity of Mutation Points (MP) spent. |
 
-## See Also
-
-* [[!feral]]
-* [[!module]]
-* [[!contact]]
-
 ## Examples
 
 * `!mutation 3`
 * `!mut 2`
 * `!mp 1`
+
+## See Also
+
+* [[!feral]]
+* [[!module]]
+* [[!contact]]
