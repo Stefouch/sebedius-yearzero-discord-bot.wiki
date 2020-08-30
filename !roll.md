@@ -21,4 +21,7 @@ Rolls for a random critical injury.
 | `-nerves\|-nerve` | Applies the talent *Nerves of Steel* (Alien RPG). |
 | `-minpanic <value>` | Adjusts a minimum treshold for multiple consecutive panic effects (Alien RPG). |
 
+## Reaction Menu
+
+
 ## Examples
