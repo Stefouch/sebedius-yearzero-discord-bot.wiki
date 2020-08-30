@@ -12,7 +12,7 @@ You can help expand Sebedius's Catalogs. Create a Google or Excel sheet followin
 Monsters catalog: ./gamedata/<game>/<game>-monsters-catalog.csv
 Weapons catalog:  ./gamedata/<game>/<game>-weapons-catalog.csv
 ```
-Replace `<game>` with one of the supported [[game's abbreviations|game]].
+Replace `<game>` with one of the supported [[game's abbreviations|Games]].
 
 # Monsters Catalog Syntax
 
@@ -27,7 +27,7 @@ The table should contain several columns. Each column defines a "property" of th
 | armor | Number(s) | Armor Rating of the monster.<br>Specific types of resistances are defined with the syntax `type:value`, like `fire:2`.<br>Multiple values are separated with a `\|` horizontal bar character.<br>For damage immunities, use a value of `1000`. |
 | skills | String(s) & Number(s) | Skills of the monster. Syntax: `<skill_1> <value_1>\|<skill_2> <value_2>\|...` like `Fight 2\|Shoot 3`.<br>Multiple values are separated with a `\|` horizontal bar character. |
 | special | Text | Any additional special features. Plain text. |
-| source | Keyword | Source of the monster (which defines its dice mechanics). See [[game's abbreviations\|game]]. |
+| source | Keyword | Source of the monster (which defines its dice mechanics). See [[game's abbreviations\|Games]]. |
 | attacks | *See below* | Weapons or signature attacks of the monster.<br>Multiple attacks are separated with a `\|` horizontal bar character. |
 
 ## Monster's Attack Syntax
@@ -42,7 +42,7 @@ A monster's attack can be defined by several different syntaxes:
 | `{<name>}` | {kungfu} | Shortcut for `{<name>:0:1:r0}`. |
 | `{<weaponID>}` | {wmyz-scrapknife} | Redirects to a [weapon](#Weapons-Catalog-Syntax) from the catalogs. |
 | `{<name>:<effect>}` | {repairs:Can perform repairs.} | Creates a special attack with only a name and an effect. |
-| `{<name>:<bonus>:<damage>:[c\|r]<range>}` | {acid spit:0:1:2} | Creates an attack with name, bonus, damage and [[range\|ranges]].<br>**Fixed Bonus Value:** Use `(bonus)` in parentheses to set a fixed value of dice not increased by the monster's stats.<br>**Fixed Damage Value:** Use `(damage)` in parentheses to set a fixed value of damage not increased by stunts.<br>**Range Prefixes:**<br>• `c` → Forces close-combat. *E.g. `c1`*<br>• `r` → Forces ranged-combat. *E.g. `r0`* |
+| `{<name>:<bonus>:<damage>:[c\|r]<range>}` | {acid spit:0:1:2} | Creates an attack with name, bonus, damage and [[range\|Ranges]].<br>**Fixed Bonus Value:** Use `(bonus)` in parentheses to set a fixed value of dice not increased by the monster's stats.<br>**Fixed Damage Value:** Use `(damage)` in parentheses to set a fixed value of damage not increased by stunts.<br>**Range Prefixes:**<br>• `c` → Forces close-combat. *E.g. `c1`*<br>• `r` → Forces ranged-combat. *E.g. `r0`* |
 | `{<name>:<bonus>:<damage>:[c\|r]<range>:<special>}` | {attack:0:1:0:Inflicts doubt instead of damage.} | Same as above, but with an additional special effect.<br>**Auto Replace:**<br>• `~` → Monster's name<br>• `~success` → Success symbol<br>• `\n` – Carriage return |
 
 ## Examples
@@ -74,11 +74,11 @@ The table should contain several columns. Each column defines a "property" of th
 | grip | Number | Number of hands needed to use the weapon.<br>`1`: one-handed weapon<br>`2`: two-handed weapon<br>`-1`: mounted weapon (can't be carried) |
 | bonus | Number | Weapon's bonus. |
 | damage | Number | Weapon's damage. |
-| range | Number | Weapon's [[range\|ranges]]. |
+| range | Number | Weapon's [[range\|Ranges]]. |
 | ranged | Boolean | Whether the weapon is ranged or not. Allowed values: `true` or `false`. |
 | features | Keyword(s) | Weapon's features. Multiple keywords are separated with a `\|` horizontal bar character. Allowed keywords are: `armor piercing N`, `artifact`, `barrels N`, `blast power N`, `clip`, `energy`, `explosive`, `fire`, `fullauto`, `gyrojet`, `heavy`, `juryrigged`, `mounted`, `light`, `rot` and `tiny`. *(Replace N with a number.)* |
 | special | Text | Any additional special features. Plain text. |
-| source | Keyword | Source of the weapon (which defines its dice mechanics). See [[game's abbreviations\|game]]. |
+| source | Keyword | Source of the weapon (which defines its dice mechanics). See [[game's abbreviations\|Games]]. |
 
 ## Examples
 
