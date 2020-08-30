@@ -9,9 +9,10 @@ You can help expand Sebedius with Signature Attacks. Create a Google or Excel sh
 # Filename Syntax
 
 ```
-./gamedata/<game>/atk-<monsterName>.csv
+./gamedata/<game>/atk-<monsterName>.<lang>.csv
 ```
-Replace `<game>` with one of the supported [[game's abbreviations|game]].
+Replace `<game>` with one of the supported [[game's abbreviations|game]].<br>
+Replace `<lang>` with the code for the language used in the file. English: `en`.
 
 # Signature Attack Syntax
 
@@ -21,8 +22,12 @@ The table should contain several columns. Each column defines a "property" of th
 | :-- | :-- | :-- |
 | ref | Reference<br>or range of references | Th die's result corresponding to the attack. Either a single digit, or a range with two digits separated by `-`. |
 | name | String | Short name of the attack, in UPPERCASE. |
-| base | Number | Quantity of dice rolled for the attack. |
+| base | Number | Quantity of (Skill) dice rolled for the attack. |
 | damage | Number | Quantity of damage dealt by the attack. |
-| range | Number | Range of the attack. |
-| crit | Number \| Boolean | Critical injury inflicted by the attack. |
-| effect | Text | Effect of the attack. |
+| range | Number | [[Range\|Ranges]] of the attack. |
+| crit | Number<br>or Boolean | `X`: Gets the X<sup>th</sup> critical injury.<br>`true`: Draws a random critical injury. |
+| effect | Text | Effect of the attack, in plain text. |
+
+## Notes
+
+* If an attack don't use a property, don't put a value of `0`. Left it empty instead.
