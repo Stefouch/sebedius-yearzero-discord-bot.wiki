@@ -43,6 +43,6 @@ Rolls for a random critical injury.
 
 ## Examples
 
-* `!crit` → Draws a random critical injury from the Damage table in the default game (*MYZ* or any other).<br>
-* `!crit fbl slash` or `!critf slash` → Draws a random critical injury from the Slash damage table in *Forbidden Lands*.<br>
+* `!crit` → Draws a random critical injury from the Damage table in the default game (*MYZ* or any other).
+* `!crit fbl slash` or `!critf slash` → Draws a random critical injury from the Slash damage table in *Forbidden Lands*.
 * `!crita 66` → Draws the 66<sup>th</sup> critical injury from the Damage table in *Alien RPG*. You're dead.
