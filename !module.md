@@ -11,13 +11,13 @@ Rolls dice for a **Mechatron Module** and checks for any **Overheating**.
 | :-- | :-- |
 | `<ep>` | Quantity of Energy Points (EP) spent. |
 
+## Examples
+
+* `!module 2`
+* `!ep 1`
+
 ## See Also
 
 * [[!mutation]]
 * [[!feral]]
 * [[!contact]]
-
-## Examples
-
-* `!module 2`
-* `!ep 1`
