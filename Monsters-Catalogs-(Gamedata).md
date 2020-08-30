@@ -1,6 +1,6 @@
 With the [[!monster]] and [[!attack]] commands, you can retrieve monster's details and signature attacks from the various corebooks.
 
-The data is stored in Sebedius inside **Catalogs** `.csv` files in the `./gamedata` folder.
+The data is stored in Sebedius inside **Catalogs** in the `./gamedata` folder. These files are `;`-separated `.csv` tables.
 
 ## Contribute
 
@@ -16,7 +16,30 @@ Replace `<game>` with one of the supported [[game's abbreviations|game]].
 
 ## Monsters Catalog Syntax
 
-The table should contain several columns.
+The table should contain several columns, each defines a "property" of the monster. Each line in the table defines the properties of a single monster.
+
+| Property | Type | Description |
+| :-- | :-- | :-- |
+| id | String | The unique identification string for the monster. Syntax is `m<game>-type-name`. |
+| strength, agility, wits, empathy | Number | Attributes of the monster, or their equivalents. |
+| speed | Number | Speed of the monster: how many initiative cards it draws in combat. |
+| hp | Number | Health value of the monster. Usually equal to the Strength attribute. |
+| armor | Number(s) | Armor Rating of the monster.<br>Specific types of resistances are defined with the syntax `type:value`, like `fire:2`.<br>Multiple values are separated with a `\|` horizontal bar character.<br>For damage immunities, use a value of `1000`. |
+| skills | String(s) & Number(s) | Skills of the monster. Syntax: `<skill_1> <value_1>\|<skill_2> <value_2>\|...` like `Fight 2|Shoot 3`.<br>Multiple values are separated with a `\|` horizontal bar character. |
+| special | Text | Any additional special features. Plain text. |
+| source | String | Source of the monster (which defines its dice mechanics). See [[game's abbreviations\|game]]. |
+| attacks | Object(s) | Weapons or signature attacks of the monster. See below.<br>Multiple attacks are separated with a `\|` horizontal bar character. |
+
+### Monster's Attack Syntax
+
+A monster's attack can be defined by several different syntaxes:
+
+| Syntax | Example | Description |
+| :-- | :-- | :-- |
+| `plain text` | Hello World! | Plain text. |
+| `{unarmed}` | {unarmed} | Unarmed attack. |
+
+## Examples
 
 ### MYZ & FBL
 
