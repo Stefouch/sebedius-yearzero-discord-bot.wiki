@@ -11,13 +11,13 @@ Rolls dice for a GenLab Alpha **Animal Power** and checks for any **Feral Effect
 | :-- | :-- |
 | `<fp>` | Quantity of Feral Points (FP) spent. |
 
+## Examples
+
+* `!feral 2`
+* `!fp 1`
+
 ## See Also
 
 * [[!mutation]]
 * [[!module]]
 * [[!contact]]
-
-## Examples
-
-* `!feral 2`
-* `!fp 1`
