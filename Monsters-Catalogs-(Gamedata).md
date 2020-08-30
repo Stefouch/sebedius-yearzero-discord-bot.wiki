@@ -1,6 +1,6 @@
 With the [[!monster]] and [[!attack]] commands, you can retrieve monster's details and signature attacks from the various corebooks.
 
-The data is stored in Sebedius inside **Catalogs** in the `./gamedata` folder. These files are `;`-separated `.csv` tables.
+The data is stored for Sebedius inside **Catalogs** in the `./gamedata/` folder. These files are `;`-separated `.csv` tables.
 
 # Contribute
 
@@ -16,7 +16,7 @@ Replace `<game>` with one of the supported [[game's abbreviations|game]].
 
 # Monsters Catalog Syntax
 
-The table should contain several columns. Each column defines a "property" of the monster. Each line in the table defines the properties of a single monster.
+The table should contain several columns. Each column defines a "property" of the monster. Each line defines the properties of a single monster.
 
 | Property | Type | Description |
 | :-- | :-- | :-- |
@@ -66,7 +66,7 @@ mmyz-monster-airjellies | 6 |  |  |  | 1 | 6 | 1000\|fire:0\|explosive:0 |  | Sw
 
 # Weapons Catalog Syntax
 
-The table should contain several columns. Each column defines a "property" of the weapon. Each line in the table defines the properties of a single weapon.
+The table should contain several columns. Each column defines a "property" of the weapon. Each line defines the properties of a single weapon.
 
 | Property | Type | Description |
 | :-- | :-- | :-- |
