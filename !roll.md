@@ -50,7 +50,7 @@ Rolls `X` dice of range `Y`, modified by `+Z` or `-Z`.
 
 Use a number in any combinations with these letters:
 
-| Letter | Type | Example |
+| Letter | Dice Types | Example |
 | :-- | :-- | :-- |
 | `b` | Base dice (attributes) | !roll 5b |
 | `s` | Skill dice (or Stress dice for *Alien RPG*) | !roll 3s |
@@ -62,6 +62,18 @@ Use a number in any combinations with these letters:
 | `a12` or `d12`| D12 Artifact die (see *FBL*) | !roll d12 |
 
 *Example:* `!roll 5b 3s 2g`
+
+#### Twilight 2000 4E Roll
+
+In addition, the bot recognizes the following syntax for Twilight 2000 4E:
+
+* `d12` or `a` → D12 (attribute or skill)
+* `d10` or `b` → D10 (attribute or skill)
+* `d8` or `c` → D8 (attribute or skill)
+* `d6` or `d` → D6 (attribute or skill)
+* `Xd` or `Xa` → X Ammo dice
+
+*Example:* `!rw a b 3d`
 
 ### Notes
 
