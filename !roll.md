@@ -79,14 +79,19 @@ Only the user who initially rolled the dice can push them.
 
 ## Shortcut Commands
 
-Instead of typing `!roll [game] <dice>` you can use one of the following shortcut commands to omit the `[game]` argument. For example, `!rollf 4b 3s` is the same as `!r 4b3s`.
+Instead of typing `!roll [game] <dice>` you can use one of the following shortcut commands to omit the `[game]` argument.
+
+For example, `!rf 4b 3s` is the same as `!roll fbl 4b 3s`.
 
 | Game | Command | Alias |
 | :-- | :-- | :-- |
 | *Mutant: Year Zero* | `!rollmyz` | `!rollm` or `!rm` |
 | *Forbidden Lands* | `!rollfbl` | `!rollf` or `!rf` |
 | *Alien RPG* | `!rollalien` | `!rolla` or `!ra` |
+| *Twilight 2000 4E* | `!rolltwilight` | `!rollt2k`, `!rollw` or `!rw` |
 | *Coriolis* | `!rollcoriolis` | `!rollc` or `!rc` |
+| *Tales From The Loop* | `!rolltales` | `!rollt` or `!rt` |
+| *Vaesen* | `!rollvaesen` | `!rollv` or `!rv` |
 
 ## Examples
 
