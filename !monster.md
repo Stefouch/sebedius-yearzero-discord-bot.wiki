@@ -16,13 +16,13 @@ If no argument is provided, instead generates a random monster according to the 
 | `[-attack\|-atk\|-a] [number]` | Specifies that you also want to roll an attack. If a number is added, the bot will use that value instead of rolling a random attack.<br>You can also type `<monster> [number]` instead of the `<monster> -a [number]`). |
 | `-private\|-p` | Sends the message in a private DM. |
 
-## See Also
-
-* [[!attack]]
-
 ## Examples
 
 * `!monster myz cannibal -p`
 * `!mon myz automaton -a`
 * `!mon alien xeno 6 -p`
 * `!mon`
+
+## See Also
+
+* [[!attack]]
