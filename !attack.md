@@ -23,5 +23,5 @@ Rolls a random attack from a monster.
 
 ## Examples
 
-`!attack myz cannibal -p`<br>
-`!attack alien xenomorph 6 -p`
+* `!attack myz cannibal -p`<br>
+* `!attack alien xenomorph 6 -p`
