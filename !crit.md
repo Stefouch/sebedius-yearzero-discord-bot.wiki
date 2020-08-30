@@ -40,3 +40,8 @@ Rolls for a random critical injury.
 * `s` | `synth` | `synthetic` – Critical injuries on Synthetics and Androids
 * `x` | `xeno` – Critical injuries for Xenomorphs
 * `m` | `mental` – Permanent mental traumas
+
+## Examples
+
+`!crit fbl slash` – Draws a random critical injury from the Slash damage table in Forbidden Lands.<br>
+`!crita 66` – Draws the 66<sup>th</sup> critical injury from the Damage table in Alien RPG. You're dead.
