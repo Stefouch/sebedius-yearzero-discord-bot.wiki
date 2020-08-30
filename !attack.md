@@ -19,7 +19,7 @@ Rolls a random attack from a monster.
 
 * Click ⚔️ to roll the dice of the attack.
 * Click ☠️ to roll the critical (some attacks have fixed crits, others are random).
-* Click ❌ to stop the reaction menu.
+* Click ❌ to clear the reaction menu.
 
 ## Examples
 
