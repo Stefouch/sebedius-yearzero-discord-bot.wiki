@@ -75,7 +75,7 @@ The table should contain several columns. Each column defines a "property" of th
 | bonus | Number | Weapon's bonus. |
 | damage | Number | Weapon's damage. |
 | range | Number | Weapon's [[range\|Ranges]]. |
-| ranged | Boolean | Whether the weapon is ranged or not. Allowed values: `true` or `false`. |
+| ranged | Boolean | Whether the weapon is ranged or not. Allowed values are: `true` or `false`. |
 | features | Keyword(s) | Weapon's features. Multiple keywords are separated with a `\|` horizontal bar character. Allowed keywords are: `armor piercing N`, `artifact`, `barrels N`, `blast power N`, `clip`, `energy`, `explosive`, `fire`, `fullauto`, `gyrojet`, `heavy`, `juryrigged`, `mounted`, `light`, `rot` and `tiny`. *(Replace N with a number.)* |
 | special | Text | Any additional special features. Plain text. |
 | source | Keyword | Source of the weapon (which defines its dice mechanics). See [[game's abbreviations\|Games]]. |
