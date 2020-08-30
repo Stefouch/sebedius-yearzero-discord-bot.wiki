@@ -15,4 +15,4 @@ Rolls a Resource Die *(Forbidden Lands)*.
 
 ## See Also
 
-* [[!supply]]
+* [[!supply]] *(Alien RPG)*
