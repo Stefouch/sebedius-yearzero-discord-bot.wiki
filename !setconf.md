@@ -1,5 +1,7 @@
 Sets the bot's configuration for your server.
 
+Only a member with administrator rights can use this command.
+
 ## Usage
 
 ```
