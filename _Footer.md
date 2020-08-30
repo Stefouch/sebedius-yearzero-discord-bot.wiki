@@ -1,4 +1,4 @@
-### Commands
+### List of Commands
 
 | Common | MYZ | FBL | Alien RPG | T2K | Coriolis | TftL | Vaesen | other
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
