@@ -23,5 +23,31 @@ Rolls for a random critical injury.
 
 ## Reaction Menu
 
+* Click 🔄 to push the roll.
+* *(Coriolis only)* Click to Pray the Icons (+1D).
+* *(Coriolis only)* Click to Pray the Icons if you did it in a chapel (+2D).
+* Click ❌ to clear the reaction menu.
 
 ## Examples
+
+`!roll 4b1g` – Rolls 4 base and 1 gear dice.
+
+`!roll 5b 3s -n Shake-It Off!` – Rolls 5 base, 3 skill dice, named "Shake-It Off!".
+
+`!rf 4b3s 2g a10 -n Uber ROLL -f` – Rolls 4 base, 3 skill, 2 gear dice and a D10 Artifact Die. The roll is named "Uber ROLL" and can be pushed any number of times. Uses Forbidden Lands skin for the dice.
+
+`!rf 4b 2n -pride` – Takes 4 base dice and 2 negative dice *(Forbidden Lands)*, adds a D12 Artifact Die, and rolls them all.
+
+`!roll 3b 2b 1b 2s 1s 1g 1g` – Rolls (3+2+1) base dice, (2+1) skills dice and (1+1) gear dice.
+
+`!rc 4d -p 0` – Rolls 4 dice for *Coriolis* and the roll can't be pushed.
+
+`!rv 6d -p 2` – Rolls 6 dice for *Vaesen* and the roll can be pushed twice.
+
+`!ra 8b 2s` – Rolls 8 base and 2 stress dice for the *Alien RPG*. Pushing them will add an extra stress die.
+
+`!roll d66` – Rolls a D66 (D6 × 10 + D6).
+
+`!roll 2d` – Rolls two hexahedrons.
+
+`!roll d2` – Rolls a d2 (a coin).
