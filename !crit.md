@@ -12,7 +12,7 @@ Rolls for a random critical injury.
 | Argument | Description |
 | :-- | :-- |
 | `[game]` | Specifies the [[game]] you are using. Can be omitted if you set it with [[!setconf]]. *(Default is "myz".)* |
-| `[table]` | Specifies the table you want from this game. See below for possible options. *(Default is* "damage".)* |
+| `[table]` | Specifies the table you want from this game. See below for possible options. *(Default is "damage".)* |
 | `[number]` | Specifies a fixed reference. |
 | `-private\|-p` | Sends the result in a DM. |
 
@@ -20,7 +20,23 @@ Rolls for a random critical injury.
 
 ### ☢️ Mutant: Year Zero
 
-* `dmg` or `damage` – Critical injuries from damage.
-* `h` or `horror` – The *Forbidden Lands* Horror traumas, adapted for MYZ.
-* `nt` or `nontypical` – Critical injury for non-typical damage.'
-* `p` or `pushed` – Critical injury for pushed damage (none).
+* `dmg` | `damage` – Critical injuries from damage
+* `h` | `horror` – The *Forbidden Lands* Horror traumas, adapted for MYZ
+* `nt` | `nontypical` – Critical injury for non-typical damage
+* `p` | `pushed` – Critical injury for pushed damage (none)
+
+### ⚔️ Forbidden Lands
+
+* `sl` | `slash` – Critical injuries due to Slash wounds
+* `bl` | `blunt` – Critical injuries due to Blunt force
+* `st` | `stab` – Critical injuries due to Stab wounds
+* `h` | `horror` – Horror traumas
+* `nt` | `nontypical` – Critical injury for non-typical damage
+* `p` | `pushed` – Critical injury for pushed damage (none)
+
+### 👾 Alien RPG
+
+* `dmg` | `damage` – Critical injuries from damage
+* `s` | `synth` | `synthetic` – Critical injuries on Synthetics and Androids
+* `x` | `xeno` – Critical injuries for Xenomorphs
+* `m` | `mental` – Permanent mental traumas
