@@ -76,6 +76,18 @@ The table should contain several columns, each defines a "property" of the weapo
 | damage | Number | Weapon's damage. |
 | range | Number | Weapon's range. |
 | ranged | Boolean | Whether the weapon is ranged or not. Allowed values: `true` or `false`. |
-| features | Keyword(s) | xxx |
+| features | Keyword(s) | Weapon's features. Multiple keywords are separated with a `\|` horizontal bar character. Allowed keywords are: `armor piercing N`, `artifact`, `barrels N`, `blast power N`, `clip`, `energy`, `explosive`, `fire`, `fullauto`, `gyrojet`, `heavy`, `juryrigged`, `mounted`, `light`, `rot` and `tiny`. *(Replace N with a number.)* |
 | special | Text | Any additional special features. Plain text. |
 | source | Keyword | Source of the weapon (which defines its dice mechanics). See [[game's abbreviations\|game]]. |
+
+## Examples
+
+### MYZ
+
+| id | grip | bonus | damage | range | ranged | features | special | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| wmyz-scrapknife | 1 | 1 | 2 | 0 |  | Light | Jury-Rigged | myz |
+| wmyz-assaultrifle | 2 | 3 | 2 | 3 | true | Artifact\|Clip\|Fullauto |  | myz |
+| wmyz-nailgun | 1 | 2 | 2 | 1 | true | Artifact | Jury-Rig +2 | gla |
+| wmyz-gaussrifle | 2 | 2 | 2 | 4 | true | Artifact\|Energy\|Armor Piercing 3 |  | ely |
+| wmyz-grenade-hand | 1 | 0 | 2 | 2 | true | Artifact\|Explosive\|Blast Power 9\|Light |  | ely |
