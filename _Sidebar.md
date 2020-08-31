@@ -2,7 +2,14 @@
 
 [[!roll]]<br>
 [[!crit]]<br>
+[[!init|Initiative Tracker]]<br>
 [[!setconf]]
+
+### Useful
+
+[[Command Syntax]]<br>
+[[Games' Abbreviations|Games]]<br>
+[[Troubleshooting]]
 
 ### Contribute
 
