@@ -21,8 +21,6 @@ The link will prompt you to authorize the bot on a server. Once the bot's author
 
 # List of Commands
 
-Below you'll find a list of available commands. The instructions use the following scheme:
+Commands are triggered with the prefix `!` or by mentioning the bot. This prefix can be configured for your server. The commands can be executed from channels and some of them privately through DMs.
 
-* Chevrons `<...>` mean that the argument is mandatory for the command to work.
-* Brackets `[...]` mean that the argument is facultative.
-* Vertical bar `|` means "OR". *E.g. `d6|d66` means you can type either d6 or d66 for the command.*
+Below you'll find a list of available commands.
