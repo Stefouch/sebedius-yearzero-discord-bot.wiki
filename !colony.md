@@ -1,4 +1,4 @@
-Generates a colonized planet for the *Alien RPG*.
+Generates a **colonized** planet for the *Alien RPG*.
 
 ## Usage
 
@@ -9,5 +9,5 @@ Generates a colonized planet for the *Alien RPG*.
 
 See Also
 
-* [[!star]] *(Alien RPG)*
 * [[!planet]] *(Alien RPG)*
+* [[!star]] *(Alien RPG)*
