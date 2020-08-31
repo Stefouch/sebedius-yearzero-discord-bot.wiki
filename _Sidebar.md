@@ -1,10 +1,10 @@
-#### Popular Commands
+### Popular Commands
 
 [[!roll]]<br>
 [[!crit]]<br>
 [[!setconf]]
 
-#### Contribute
+### Contribute
 
 [[Catalogs (Gamedata)]]<br>
 [[Signature Attack (Gamedata)]]
