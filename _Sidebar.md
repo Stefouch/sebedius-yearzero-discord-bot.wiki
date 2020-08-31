@@ -1,5 +1,10 @@
-[[!roll]]
+#### Popular Commands
 
-[[!crit]]
+[[!roll]]<br>
+[[!crit]]<br>
+[[!setconf]]
 
-[[Catalogs (Gamedata)]]
+#### Contribute
+
+[[Catalogs (Gamedata)]]<br>
+[[Signature Attack (Gamedata)]]
