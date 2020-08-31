@@ -9,5 +9,5 @@ Generates an **uncolonized** planet for the *Alien RPG*.
 
 See Also
 
-* [[!star]] *(Alien RPG)*
 * [[!colony]] *(Alien RPG)*
+* [[!star]] *(Alien RPG)*
