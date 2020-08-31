@@ -26,3 +26,4 @@ If no argument is provided, instead generates a random monster according to the 
 ## See Also
 
 * [[!attack]]
+* [[!demon]] *(Forbidden Lands)*
