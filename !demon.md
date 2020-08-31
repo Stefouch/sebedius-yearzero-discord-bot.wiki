@@ -6,6 +6,9 @@ Generates a random demon according to the tables found in the *Forbidden Lands -
 !demon
 ```
 
+* All bonuses from the demon's abilities are not computed into its stats/armor/skills.
+* The attacks output is not optimal on a small screen (smartphone).
+
 ## See Also
 
 * [[!monster]]
