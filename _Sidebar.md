@@ -1,0 +1,5 @@
+[[!roll]]
+
+[[!crit]]
+
+[[Catalogs (Gamedata)]]
