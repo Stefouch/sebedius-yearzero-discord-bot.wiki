@@ -43,7 +43,7 @@ A monster's attack can be defined by several different syntaxes:
 | `{<weaponID>}` | {wmyz-scrapknife} | Redirects to a [weapon](#Weapons-Catalog-Syntax) from the catalogs. |
 | `{<name>:<effect>}` | {repairs:Can perform repairs.} | Creates a special attack with only a name and an effect. |
 | `{<name>:<bonus>:<damage>:[c\|r]<range>}` | {acid spit:0:1:2} | Creates an attack with name, bonus, damage and [[range\|Ranges]].<br>**Fixed Bonus Value:** Use `(bonus)` in parentheses to set a fixed value of dice not increased by the monster's stats.<br>**Fixed Damage Value:** Use `(damage)` in parentheses to set a fixed value of damage not increased by stunts.<br>**Range Prefixes:**<br>• `c` → Forces close-combat. *E.g. `c1`*<br>• `r` → Forces ranged-combat. *E.g. `r0`* |
-| `{<name>:<bonus>:<damage>:[c\|r]<range>:<special>}` | {attack:0:1:0:Inflicts doubt instead of damage.} | Same as above, but with an additional special effect.<br>**Auto Replace:**<br>• `~` → Monster's name<br>• `~success` → Success symbol<br>• `\n` – Carriage return |
+| `{<name>:<bonus>:<damage>:[c\|r]<range>:<special>}` | {attack:0:1:0:Inflicts doubt instead of damage.} | Same as above, but with an additional special effect.<br>**Auto Replace:**<br>• `~` → Monster's name<br>• `~success` → Success symbol<br>• `\n` → Carriage return |
 
 ## Examples
 
