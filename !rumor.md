@@ -1,6 +1,6 @@
 Tells a random rumor (MYZ).
 
-All credits go to *Myr Midon* for this incredible work.
+All credit goes to *Myr Midon* for this incredible work.
 
 ## Usage
 
