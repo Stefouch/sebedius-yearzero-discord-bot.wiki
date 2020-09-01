@@ -13,12 +13,6 @@ The supported games are:
 * [Vaesen](https://frialigan.se/en/games/vaesen/)
 * Twilight 2000 4E *(pre-alpha unofficial rules)*
 
-# Add the Bot to your Server
-
-Follow this link: https://discordapp.com/api/oauth2/authorize?client_id=543445246143365130&scope=bot&permissions=355392
-
-The link will prompt you to authorize the bot on a server. Once the bot's authorized, you'll see it in the Member List.
-
 # List of Commands
 
 Commands are triggered with the prefix `!` or by mentioning the bot. This prefix can be configured for your server. The commands can be executed from channels and some of them privately through DMs.
