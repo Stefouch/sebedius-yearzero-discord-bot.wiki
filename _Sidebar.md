@@ -5,7 +5,7 @@
 [[!init|Initiative Tracker]]<br>
 [[!setconf]]
 
-### Useful
+### Useful Links
 
 [[Command Syntax]]<br>
 [[Games' Abbreviations|Games]]<br>
