@@ -1,7 +1,13 @@
 ### List of Commands
 
-| Common | MYZ | FBL | Alien RPG | T2K | Coriolis | TftL | Vaesen | Other
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [[attack\|!attack]]<br>**[[crit\|!crit]]**<br>[[drawinit\|!drawinit]]<br>**[[init\|Initiative Tracker]]**<br>[[monster\|!monster]]<br>**[[roll\|!roll]]** | [[arkthreat\|!arkthreat]]<br>[[artifact\|!artifact]]<br>[[contact\|!contact]]<br>[[critmyz\|!crit]]<br>[[drawmutation\|!drawmutation]]<br>[[feral\|!feral]]<br>[[module\|!module]]<br>[[mutation\|!mutation]]<br>[[rollmyz\|!roll]]<br>[[rumor\|!rumor]]<br>[[scrap\|!scrap]]<br>[[threat\|!threat]] | [[cast\|!cast]]<br>[[critfbl\|!crit]]<br>[[demon\|!demon]]<br>[[legend\|!legend]]<br>[[mishap\|!mishap]]<br>[[resource\|!resource]]<br>[[rollfbl\|!roll]] | [[colony\|!colony]]<br>[[critalien\|!crit]]<br>[[job\|!job]]<br>[[panic\|!panic]]<br>[[planet\|!planet]]<br>[[rollalien\|!roll]]<br>[[star\|!star]]<br>[[supply\|!supply]] | [[rolltwilight\|!roll]] | [[rollcoriolis\|!roll]] | [[rolltales\|!roll]] | [[rollvaesen\|!roll]] | [[br\|!br]]<br>[[changelog\|!changelog]]<br>[[help\|!help]]<br>[[invite\|!invite]]<br>[[ping\|!ping]]<br>[[prefix\|!prefix]]<br>**[[setconf\|!setconf]]** |
-
-[[Command Syntax]]
+| Group | Commands ([[Syntax\|Command Syntax]]) |
+| :-- | :-- |
+| **Common** | [[attack\|!attack]], **[[crit\|!crit]]**, [[drawinit\|!drawinit]], **[[init\|Initiative Tracker]]**, [[monster\|!monster]], **[[roll\|!roll]]** |
+| ***Mutant Year Zero*** | [[arkthreat\|!arkthreat]], [[artifact\|!artifact]], [[contact\|!contact]], [[critmyz\|!crit]], [[drawmutation\|!drawmutation]], [[feral\|!feral]], [[module\|!module]], [[mutation\|!mutation]], [[rollmyz\|!roll]], [[rumor\|!rumor]], [[scrap\|!scrap]], [[threat\|!threat]] |
+| ***Forbidden Lands*** | [[cast\|!cast]], [[critfbl\|!crit]], [[demon\|!demon]], [[legend\|!legend]], [[mishap\|!mishap]], [[resource\|!resource]], [[rollfbl\|!roll]] |
+| ***Alien RPG*** | [[colony\|!colony]], [[critalien\|!crit]], [[job\|!job]], [[panic\|!panic]], [[planet\|!planet]], [[rollalien\|!roll]], [[star\|!star]], [[supply\|!supply]] |
+| ***Twilight 2000*** | [[rolltwilight\|!roll]] |
+| ***Coriolis*** | [[rollcoriolis\|!roll]] |
+| ***Tales From the Loop*** | [[rolltales\|!roll]] |
+| ***Vaesen*** | [[rollvaesen\|!roll]] |
+| **Utility** | [[br\|!br]], [[changelog\|!changelog]], [[help\|!help]], [[invite\|!invite]], [[ping\|!ping]], [[prefix\|!prefix]], **[[setconf\|!setconf]]** |
