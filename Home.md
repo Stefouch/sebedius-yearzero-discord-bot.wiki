@@ -15,6 +15,6 @@ The supported games are:
 
 # List of Commands
 
-Commands are triggered with the prefix `!` or by mentioning the bot. This prefix can be configured for your server. The commands can be executed from channels and some of them privately through DMs.
+Commands are triggered with the default prefix `!` or by mentioning the bot with `@Sebedius`. This prefix can be configured for your server. The commands can be executed from channels and some of them privately through DMs.
 
-Below you'll find a list of available commands.
+Below you'll find a list of available commands. They use a generic [[syntax|Command Syntax]].
