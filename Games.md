@@ -6,7 +6,7 @@ Supported games are:
   * `ely` – Mutant: Elysium
 * `fbl` – Forbidden Lands
 * `alien` – Alien RPG
-* `t2k` – Twilight 2000 v4
+* `t2k` – Twilight 2000 4E
 * `coriolis` – Coriolis
 * `tales` – Tales from the Loop
 * `vaesen` – Vaesen
