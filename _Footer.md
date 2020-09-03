@@ -10,4 +10,5 @@
 | ***Coriolis*** | [[rollcoriolis\|!roll]] |
 | ***Tales From the Loop*** | [[rolltales\|!roll]] |
 | ***Vaesen*** | [[rollvaesen\|!roll]] |
-| **Utility** | [[br\|!br]], [[changelog\|!changelog]], [[help\|!help]], [[invite\|!invite]], [[ping\|!ping]], [[prefix\|!prefix]], **[[setconf\|!setconf]]** |
+| **PbP Tools** | [[br\|!br]], [[embed\|!embed]] |
+| **Miscellaneous** | [[changelog\|!changelog]], [[help\|!help]], [[invite\|!invite]], [[ping\|!ping]], [[prefix\|!prefix]], **[[setconf\|!setconf]]** |
