@@ -19,7 +19,7 @@ Creates a random Zone sector.
 | `-lang\|-language\|-lng <language_code>` | Uses a different language. See [[!setconf]] for available options. |
 | `-hide\|-private\|-h` | Hides most information behind several spoiler tags. |
 
-All other unrecognized text is merged and turned into a custom title for the sector.
+All other unrecognized words are merged and turned into a custom title for the sector.
 
 ## Examples
 
