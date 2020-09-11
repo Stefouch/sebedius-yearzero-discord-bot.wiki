@@ -28,8 +28,9 @@ All other unrecognized text is merged and turned into a custom title for the sec
 * `!sector -lvl 3` – Sets the Threat Level to 3.
 * `!sector -lvl +3` – The random Threat Level will be increased by 3 before being rolled.
 * `!sector -lvl 2 -night` – Sets the Threat Level to 5.
-* `!sector -t 0` – Forces no threats.
+* `!sector -t 0` – The sector won't have any threat.
 * `!sector -t 1` – The sector will only have 1 threat.
 * `!sector -t +1` – The sector will have at least 1 threat.
 * `!sector -rot 10 -ruin` – The sector will have a (capped) Rot Level of 3 *(Rot Hotspot)* and some ruins to explore.
-* `!sector -rot 1 -lvl 6 -night -ruin -t +1 -h` – 
+* `!sector -rot 0 -lvl 6 -night -ruin -t +1 -h` – Rot Oasis with Threat Level 9, at least 1 threat, and a ruin. Information is hidden.
+* `!sector The -lvl 2 Purification -h Plant` – This sector will be named "The Purification Plant".
