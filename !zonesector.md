@@ -3,7 +3,8 @@ Creates a random Zone sector.
 ## Usage
 
 ```
-!zonesector
+!zonesector [arguments...]
+!sector     [arguments...]
 ```
 
 ## Arguments
