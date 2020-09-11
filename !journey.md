@@ -18,8 +18,9 @@ The command has two subcommands:
 
 | Argument | Description |
 | :-- | :-- |
-| `-quarter\|-q\|`<br />`-quarterday\|-qd`<br />`<label>` | Defines the current Quarter of Day.<br />Options are:<br />• `MORNING`<br />• `DAY` *(Default)*<br />• `EVENING`<br />• `NIGHT` |
-| 
+| `-quarter\|-q\|`<br />`-quarterday\|-qd`<br />`<label>` | Defines the current Quarter of Day.<br />Available labels are:<br />• `MORNING`<br />• `DAY` *(default)*<br />• `EVENING`<br />• `NIGHT` |
+| `-season\|-s <label>` | Defines the current season.<br />Available labels are:<br />• `SPRING` *(default)*<br />• `SUMMER`<br />• `AUTUMN`<br />• `WINTER` |
+| `-terrain\|-t <label>` | Defines the current terrain type.<br />Available labels are:<br />• `PLAINS` *(default)*, `FOREST`, `DARKFOREST`<br />• `HILLS`, `MONTAINS`, `HIGHMOUNTAINS`<br />• `LAKE`, `RIVER`<br />• `MARSHLANDS`, `QUAGMIRE`<br />• `RUINS` |
 
 ## Mishap
 
@@ -29,3 +30,7 @@ The command has two subcommands:
 !journey -mishap [activity] [title]
 !journey -m      [activity] [title]
 ```
+
+| Argument | Description |
+| :-- | :-- |
+|
