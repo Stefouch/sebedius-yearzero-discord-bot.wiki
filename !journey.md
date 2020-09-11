@@ -2,6 +2,8 @@ Performs a *Forbidden Lands* Journey.
 
 ## Usage
 
+The command is invoked with `!journey` or `!jou`.
+
 The command has two subcommands:
 
 * `create` – Creates a Journey (basic).
@@ -18,7 +20,7 @@ The command has two subcommands:
 
 | Argument | Description |
 | :-- | :-- |
-| `-quarter\|-q\|`<br />`-quarterday\|-qd`<br />`<label>` | Defines the current Quarter of Day.<br />Available labels are:<br />• `MORNING`<br />• `DAY` *(default)*<br />• `EVENING`<br />• `NIGHT` |
+| `-quarter\|-q\|\|-d`<br />`-quarterday\|-qd`<br />`<label>` | Defines the current Quarter of Day.<br />Available labels are:<br />• `MORNING`<br />• `DAY` *(default)*<br />• `EVENING`<br />• `NIGHT` |
 | `-season\|-s <label>` | Defines the current season.<br />Available labels are:<br />• `SPRING` *(default)*<br />• `SUMMER`<br />• `AUTUMN`<br />• `WINTER` |
 | `-terrain\|-t <label>` | Defines the current terrain type.<br />Available labels are:<br />• `PLAINS` *(default)*, `FOREST`, `DARKFOREST`<br />• `HILLS`, `MONTAINS`, `HIGHMOUNTAINS`<br />• `LAKE`, `RIVER`<br />• `MARSHLANDS`, `QUAGMIRE`<br />• `RUINS` |
 
@@ -47,4 +49,13 @@ These arguments are common to both subcommands.
 | :-- | :-- |
 | `-lang\|-language\|-lng <language_code>` | Uses a different language. See [[!setconf]] for available options. |
 
-All other unrecognized words are merged and turned into a custom title for the sector.
+All other unrecognized words are merged and turned into a custom title for the journey.
+
+## Examples
+
+* `!journey` – Nothing happens. A subcommand must be used.
+* `!journey create -d evening -s summer -t hills` – A journey into hills at evening during the summer.
+* `!jou c -d night -t forest` – A journey into forest at night during the spring.
+* `!journey mishap` – Starts a menu to choose an activity.
+* `!jou m hunt` – Draws a random Hunting Mishap.
+* `!jou m leadtheway` – Draws a random Leading the Way Mishap.
