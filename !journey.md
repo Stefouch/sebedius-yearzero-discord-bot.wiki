@@ -45,4 +45,6 @@ These arguments are common to both subcommands.
 
 | Argument | Description |
 | :-- | :-- |
-|
+| `-lang\|-language\|-lng <language_code>` | Uses a different language. See [[!setconf]] for available options. |
+
+All other unrecognized words are merged and turned into a custom title for the sector.
