@@ -31,6 +31,18 @@ The command has two subcommands:
 !journey -m      [activity] [title]
 ```
 
+Possible activities that have Mishaps:
+* Lead The Way: `leadtheway`
+* Make Camp: `makecamp`
+* Forage: `forage`
+* Hunt: `hunt`
+* Fish: `fish`
+* Sea Travel: `seatravel`
+
+## Other Arguments
+
+These arguments are common to both subcommands.
+
 | Argument | Description |
 | :-- | :-- |
 |
