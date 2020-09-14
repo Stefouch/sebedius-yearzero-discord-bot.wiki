@@ -5,3 +5,7 @@ Checks the bot's latency.
 ```
 !ping
 ```
+
+### Cooldown
+
+The command has a cooldown of **10** seconds.
