@@ -9,6 +9,10 @@ The command has two subcommands:
 * `create` – Creates a Journey (basic).
 * `mishap` – Draws a random Journey mishap.
 
+### Cooldown
+
+The command has a cooldown of **1** minute.
+
 ## Create
 
 ```
