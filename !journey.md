@@ -80,5 +80,5 @@ These arguments are common to both subcommands.
 * `!jou m hunt` – Draws a random Hunting Mishap.
 * `!jou m leadtheway` – Draws a random Leading the Way Mishap.
 * `!jou c -d -s -t` – Prompts for a Quarter, a Season and a Terrain before creating the journey.
-* `!jou c -fbr` – Draws random *Bitter Reach* weather effects.
+* `!jou c -fbr` – Creates a journey and draws random *Bitter Reach* weather effects.
 * `!jou m -fbr` – Uses Mishaps tables from *Bitter Reach*.
