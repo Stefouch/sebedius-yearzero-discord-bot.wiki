@@ -4,7 +4,7 @@ With this command, you can **Create** a Journey with defined *Quarter Day*, *Sea
 
 You can also draw a random **Mishap** for a failed activity.
 
-Weather and tables from *Bitter Reach* are also available.
+Weather effects and Mishaps tables for *The Bitter Reach* are also available.
 
 ## Usage
 
@@ -30,9 +30,9 @@ The command has a cooldown of **1** minute.
 | :-- | :-- |
 | `[QUARTER_DAY]` | Defines the current **Quarter of Day**.<br />Available options are: `morning`, `day` *(default)*, `evening` and `night`. |
 | `-quarter\|-q\|\|-d`<br />`-quarterday\|-qd`<br />`[search]` | Prompts a menu to choose a **Quarter of Day** option, filtered by what you provided in the `[search]` parameter. |
-| `[SEASON]` | Defines the current **Season**.<br />Available labels are: `spring` *(default)*, `summer`, `autumn` and `winter`. |
+| `[SEASON]` | Defines the current **Season**.<br />Available options are: `spring` *(default)*, `summer`, `autumn` and `winter`. |
 | `-season\|-s [search]` | Prompts a menu to choose a **Season** option, filtered by what you provided in the `[search]` parameter. |
-| `[TERRAIN]` | Defines the current **Terrain** type.<br />Available labels are:<br />• `plains` *(default)*, `forest`, `dark_forest`<br />• `hills`, `mountains`, `high_mountains`<br />• `lake`, `river`, `ocean`<br />• `marshlands`, `quagmire`, `ruins`<br />• *(Bitter Reach)* `tundra`, `ice_cap`, `beneath_the_ice`, `ice_forest` and `sea_ice`. |
+| `[TERRAIN]` | Defines the current **Terrain** type.<br />Available options are:<br />• `plains` *(default)*, `forest`, `dark_forest`<br />• `hills`, `mountains`, `high_mountains`<br />• `lake`, `river`, `ocean`<br />• `marshlands`, `quagmire`, `ruins`<br />• *(Bitter Reach)* `tundra`, `ice_cap`, `beneath_the_ice`, `ice_forest` and `sea_ice`. |
 | `-terrain\|-t [search]` | Prompts a menu to choose a **Terrain** option, filtered by what you provided in the `[search]` parameter. |
 | `...arguments` | See [other common arguments](#Other-Arguments) below. |
 
