@@ -10,10 +10,11 @@ Weather effects and Mishaps tables for *The Bitter Reach* are also available.
 
 The command is invoked with `!journey` or `!jou`.
 
-The command has two subcommands:
+The command has three subcommands:
 
 * `create` – Creates a Journey.
 * `mishap` – Draws a random Journey mishap.
+* `help` – Displays this help.
 
 ### Cooldown
 
