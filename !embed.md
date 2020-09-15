@@ -8,6 +8,10 @@ Creates an embed message.
 
 Both the title and the description of the embed are mandatory and must be separated by an `|` horizontal bar character.
 
+### Cooldown
+
+The command has a cooldown of **5** seconds.
+
 ## Examples
 
 ```
