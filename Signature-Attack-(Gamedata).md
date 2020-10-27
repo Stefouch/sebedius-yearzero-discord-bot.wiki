@@ -20,7 +20,7 @@ The table should contain several columns. Each column defines a "property" of th
 
 | Property | Type | Description |
 | :-- | :-- | :-- |
-| ref | Reference<br>or range of references | Th die's result corresponding to the attack. Either a single digit, or a range with two digits separated by `-`. |
+| ref | Reference<br>or range of references | The die's result corresponding to the attack. Either a single digit, or a range with two digits separated by `-`. |
 | name | String | Short name of the attack, in UPPERCASE. |
 | base | Number | Quantity of (Skill) dice rolled for the attack.<br>**Fixed Value:** Use `(base)` in parentheses to set a fixed value of dice not increased by the monster's stats. |
 | damage | Number | Quantity of damage dealt by the attack.<br>**Fixed Value:** Use `(damage)` in parentheses to set a fixed value of damage not increased by stunts. |
