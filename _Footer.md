@@ -7,7 +7,7 @@
 | ***Forbidden Lands*** | [[cast\|!cast]], [[critfbl\|!crit]], [[demon\|!demon]], [[journey\|!journey]], [[legend\|!legend]], [[mishap\|!mishap]], [[resource\|!resource]], [[rollfbl\|!roll]] |
 | ***Alien RPG*** | [[colony\|!colony]], [[critalien\|!crit]], [[job\|!job]], [[panic\|!panic]], [[planet\|!planet]], [[rollalien\|!roll]], [[star\|!star]], [[supply\|!supply]] |
 | ***Twilight 2000*** | [[rolltwilight\|!roll]] |
-| ***Coriolis*** | [[rollcoriolis\|!roll]] |
+| ***Coriolis*** | [[rollcoriolis\|!roll]], [[critcoriolis\|!crit]] |
 | ***Tales From the Loop*** | [[rolltales\|!roll]] |
 | ***Vaesen*** | [[rollvaesen\|!roll]] |
 | **PbP Tools** | [[br\|!br]], [[embed\|!embed]] |
