@@ -4,9 +4,10 @@ Rolls for a random critical injury.
 
 ```
 !crit [game] [table] [number] [-private|-p]
-!critalien|crita [table] [number] [-private|-p]
-!critfbl|critf   [table] [number] [-private|-p]
-!critmyz|critm   [table] [number] [-private|-p]
+!critalien|crita    [table] [number] [-private|-p]
+!critfbl|critf      [table] [number] [-private|-p] [-lucky [rank]]
+!critmyz|critm      [table] [number] [-private|-p]
+!critcoriolis|critc [table] [number] [-private|-p]
 ```
 
 | Argument | Description |
