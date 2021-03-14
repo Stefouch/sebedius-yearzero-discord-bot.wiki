@@ -23,7 +23,7 @@ Rolls for a random critical injury.
 
 * `dmg` | `damage` – Critical injuries from damage
 * `h` | `horror` – The *Forbidden Lands* Horror traumas, adapted for MYZ
-* `nt` | `nontypical` – Critical injury for non-typical damage
+* `nt` | `atypical` | `nontypical` – Critical injury for non-typical damage
 * `p` | `pushed` – Critical injury for pushed damage (none)
 
 ### ⚔️ Forbidden Lands
@@ -32,7 +32,7 @@ Rolls for a random critical injury.
 * `bl` | `blunt` – Critical injuries due to Blunt force
 * `st` | `stab` – Critical injuries due to Stab wounds
 * `h` | `horror` – Horror traumas
-* `nt` | `nontypical` – Critical injury for non-typical damage
+* `nt` | `atypical` | `nontypical` – Critical injury for non-typical damage
 * `p` | `pushed` – Critical injury for pushed damage (none)
 
 ### 👾 Alien RPG
@@ -41,6 +41,11 @@ Rolls for a random critical injury.
 * `s` | `synth` | `synthetic` – Critical injuries on Synthetics and Androids
 * `x` | `xeno` – Critical injuries for Xenomorphs
 * `m` | `mental` – Permanent mental traumas
+
+### 🌟 Coriolis
+
+* `dmg` | `damage` – Critical injuries from damage
+* `nt` | `atypical` | `nontypical` – Critical injury for non-typical damage
 
 ## Examples
 
