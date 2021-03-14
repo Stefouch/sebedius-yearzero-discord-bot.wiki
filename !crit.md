@@ -50,8 +50,8 @@ Rolls for a random critical injury.
 
 ### 🦋 Vaesen
 
-* `dmg` | `damage` – Physical critical injuries.
-* `m` | `mental` – Mental critical injuries.
+* `dmg` | `damage` – Physical critical injuries
+* `m` | `mental` – Mental critical injuries
 
 ## Examples
 
