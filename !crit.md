@@ -16,7 +16,7 @@ Rolls for a random critical injury.
 | `[table]` | Specifies the table you want from this game. See below for possible options. *(Default is "damage".)* |
 | `[number]` | Specifies a fixed reference. |
 | `-private\|-p` | Sends the result in a DM. |
-| `-lucky\|-ly <rank>` | *Lucky* talent from *Forbidden Lands*, with rank `1`, `2` or `3`. |
+| `-lucky\|-ly <rank>` | *Lucky* talent — On rank `1`, rolls twice and takes the lowest. On `2`, rolls twice and takes the lowest inverted. On `3`, takes the first critical injury (#11). |
 
 ## Available Critical Tables
 
