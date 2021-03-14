@@ -48,6 +48,11 @@ Rolls for a random critical injury.
 * `dmg` | `damage` – Critical injuries from damage
 * `nt` | `atypical` | `nontypical` – Critical injury for non-typical damage
 
+### 🦋 Vaesen
+
+* `dmg` | `damage` – Physical critical injuries.
+* `m` | `mental` – Mental critical injuries.
+
 ## Examples
 
 * `!crit` → Draws a random critical injury from the Damage table in the default game (*MYZ* or any other).
