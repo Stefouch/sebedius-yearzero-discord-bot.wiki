@@ -15,7 +15,7 @@ Generates an **uncolonized** planet for the *Alien RPG*.
 ## Examples
 
 * `!planet Enceladus -type icy`
-* `!planet Jupiter -t gasgiant`
+* `!planet Saturn -t gasgiant`
 
 ## See Also
 
