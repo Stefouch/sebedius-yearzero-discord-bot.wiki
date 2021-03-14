@@ -5,7 +5,7 @@ Rolls for a random critical injury.
 ```
 !crit [game] [table] [number] [-private|-p]
 !critalien|crita    [table] [number] [-private|-p]
-!critfbl|critf      [table] [number] [-private|-p] [-lucky [rank]]
+!critfbl|critf      [table] [number] [-private|-p] [-lucky <rank>]
 !critmyz|critm      [table] [number] [-private|-p]
 !critcoriolis|critc [table] [number] [-private|-p]
 ```
@@ -16,6 +16,7 @@ Rolls for a random critical injury.
 | `[table]` | Specifies the table you want from this game. See below for possible options. *(Default is "damage".)* |
 | `[number]` | Specifies a fixed reference. |
 | `-private\|-p` | Sends the result in a DM. |
+| `-lucky\|-ly <rank>` | *Lucky* talent from *Forbidden Lands*, with rank `1`, `2` or `3`. |
 
 ## Available Critical Tables
 
