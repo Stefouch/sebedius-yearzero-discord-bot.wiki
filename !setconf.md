@@ -13,7 +13,7 @@ If you omit the new value, it returns the current value.
 | :-- | :-- |
 | `prefix [new prefix]` | Gets or sets the prefix for triggering the commands of the bot *(can be `?` or `>` or anything else)*. |
 | `game [game code]` | Gets or sets the default [[game\|Games]] used *(for dice skins and critical injuries tables)*. |
-| `lang [language code]` | Gets or sets the default language *(for translations)*.<br>There are no options currently (it's implemented for future updates). |
+| `lang [language code]` | Gets or sets the default language *(for translations)*. |
 
 ## Example
 
@@ -23,6 +23,8 @@ If you omit the new value, it returns the current value.
 * `!setconf game` → Gets the current value for the "game" parameter.
 * `!setconf game t2k` → Sets the game to *Twilight 2000*.
 * `!setconf game dtc` → Returns an error.
+* `!setconf lang` → Gets the current language code of the bot's default localisation.
+* `!setconf lang de` → Switches the bot's default localisation to German.
 
 ## See Also
 
