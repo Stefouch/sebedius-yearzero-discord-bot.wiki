@@ -13,7 +13,7 @@ If you omit the new value, it returns the current value.
 | :-- | :-- |
 | `prefix [new prefix]` | Gets or sets the prefix for triggering the commands of the bot *(can be `?` or `>` or anything else)*. |
 | `game [game code]` | Gets or sets the default [[game\|Games]] used *(for dice skins and critical injuries tables)*. |
-| `lang [language code]` | Gets or sets the default language *(for translations)*. |
+| `lang [language code]` | Gets or sets the default [[language\|Langs]] *(for translations)*. |
 
 ## Example
 
