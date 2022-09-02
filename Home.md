@@ -1,3 +1,7 @@
+> ⚠️ **Important!** ⚠️
+> As of September 1st 2022, prefixed `!commands` are disabled. Use slash commands instead!
+> This wiki is now deprecated.
+
 # Year Zero Discord Bot
 
 [![Discord Bots](https://discordbots.org/api/widget/status/543445246143365130.svg)](https://discordbots.org/bot/543445246143365130)
